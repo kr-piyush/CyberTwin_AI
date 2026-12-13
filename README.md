@@ -16,7 +16,7 @@
 ---
 ## ✨ Key Features
 
-- **🚀 Hackathon Judge Click Simulator**: Dedicated top-header control button to inject simulated real-time user events (`usr-hackathon-XXXX`), test presets (Impossible Travel, Insider Threat), or custom JSON payloads into the pipeline with instant feedback.
+- **🚀 Click Simulator**: Dedicated top-header control button to inject simulated real-time user events (`usr-employee-XXXX`), test presets (Impossible Travel, Insider Threat), or custom JSON payloads into the pipeline with instant feedback.
 - **⚡ Tri-Model Consensus Defense**:
   1. **Behavioral Autoencoder**: Point-in-time anomaly scoring (PyTorch MSE loss).
   2. **CyberSequenceTransformer**: Temporal "low-and-slow" multi-step sequence scoring.
@@ -114,7 +114,7 @@ npm run dev
 
 The repository includes a ready-to-use 100% free `render.yaml` Blueprint file for Render.com.
 
-1. Push code to GitHub: `justynigam/AI-Cybertwin`
+1. Push code to GitHub: `kr-piyush/CyberTwin_AI`
 2. Go to [Render Dashboard](https://dashboard.render.com/) $\rightarrow$ **New +** $\rightarrow$ **Blueprint**.
 3. Connect your repository. Render will automatically provision:
    - **PostgreSQL Database** (`cybertwin-postgres`)
